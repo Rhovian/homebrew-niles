@@ -1,25 +1,25 @@
 class Niles < Formula
   desc "Coordinate coding agents from different model families in tmux."
   homepage "https://github.com/Rhovian/niles"
-  version "1.15.0"
+  version "1.16.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Rhovian/niles/releases/download/v1.15.0/niles-aarch64-apple-darwin.tar.xz"
-      sha256 "dfca994e9a3a27805c792bc39f493d8858d1ff6062e310d79989abe51c205818"
+      url "https://github.com/Rhovian/niles/releases/download/v1.16.0/niles-aarch64-apple-darwin.tar.xz"
+      sha256 "794312d499f1d19e149aa361b91b115f086015914ab4cc492ac81701320e5c04"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Rhovian/niles/releases/download/v1.15.0/niles-x86_64-apple-darwin.tar.xz"
-      sha256 "aa5b35660aeffe976013ea35313cfcdda8d068633c4d3a2d6e1c226c3cec2fb1"
+      url "https://github.com/Rhovian/niles/releases/download/v1.16.0/niles-x86_64-apple-darwin.tar.xz"
+      sha256 "45ab58d68796280a24a7f79c998e31c025205ab77d4fe981f90768acbf20333b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Rhovian/niles/releases/download/v1.15.0/niles-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "069c4c6dfe0b98edd545c5c3437d91f1837c79c9186c1e02fcbac547470cfdda"
+      url "https://github.com/Rhovian/niles/releases/download/v1.16.0/niles-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c62976731961639b62ab264b4269296f6132cc85652ba63579e1940757099678"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Rhovian/niles/releases/download/v1.15.0/niles-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "fdb3a9c0072c3fa27e1484244bff77d9f4fa618afc760ad00aedbe3988c800d6"
+      url "https://github.com/Rhovian/niles/releases/download/v1.16.0/niles-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6bb37a88a2164d576bb295a30273dd6598d92996c54657ad42f2febb515a09af"
     end
   end
   license "MIT"
